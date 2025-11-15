@@ -1,0 +1,16 @@
+import React from "react";
+
+export default function ConfirmModal({ title, message, onCancel, onConfirm }) {
+  return (
+    <div className="modal-overlay">
+      <div className="modal">
+        <h3>{title}</h3>
+        <p>{message}</p>
+        <div className="modal-actions">
+          <button className="btn" onClick={onCancel}>Cancel</button>
+          <button className="btn danger" onClick={onConfirm}>Delete</button>
+        </div>
+      </div>
+    </div>
+  );
+}
